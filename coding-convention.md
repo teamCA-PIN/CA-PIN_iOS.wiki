@@ -1,4 +1,4 @@
-## CA-PIN Coding Convention
+# CA-PIN Coding Convention
 
 우리만의 규칙
 =====
